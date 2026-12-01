@@ -24,7 +24,7 @@
     "jest": "30.5.2",
     "markdownlint-cli2": "0.23.3",
     "prettier": "3.9.9",
-    "renovate": "44.117.0",
+    "renovate": "45.3.2",
     "rollup": "4.60.4",
     "rollup-plugin-copy": "3.5.0",
     "rollup-plugin-delete": "3.0.2",
